@@ -4,4 +4,5 @@ Welcome to the HR-OLR wiki!
 
 1. Download intellij community edition download
 2. Download DATA Base 
-3. POST Man
+3. Download GitHub
+4. POST Man
